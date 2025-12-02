@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote Categories - QuoteHub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="simple-style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-quote-right"></i>
+                <h1>QuoteHub</h1>
+            </div>
+            
+            <!-- Desktop Menu -->
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+            <!-- Dark Mode Toggle -->
+            <div class="flex items-center">
+                <button id="darkModeToggle" class="text-gray-800 dark:text-white mr-4">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="mobile-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Quote Categories</h1>
+            <p class="text-xl max-w-2xl mx-auto">
+                Explore our collection of quotes organized by category
+            </p>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="main-content">
+        <div class="container mx-auto px-4">
+            <div class="categories-grid">
+                <!-- Attitude Quotes -->
+                <div class="category-card">
+                    <div class="category-color-bar" style="background-color: #ef4444;"></div>
+                    <div class="category-content">
+                        <div class="flex items-center mb-4">
+                            <div class="category-icon" style="background-color: #fee2e2;">
+                                <i class="fas fa-fire" style="color: #ef4444;"></i>
+                            </div>
+                            <h3>Attitude</h3>
+                        </div>
+                        <p>
+                            Bold and confident quotes to boost your self-esteem
+                        </p>
+                        <button onclick="generateCategoryQuote('attitude')" class="generate-category-btn">
+                            Generate Quote
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Love Quotes -->
+                <div class="category-card">
+                    <div class="category-color-bar" style="background-color: #ec4899;"></div>
+                    <div class="category-content">
+                        <div class="flex items-center mb-4">
+                            <div class="category-icon" style="background-color: #fce7f3;">
+                                <i class="fas fa-heart" style="color: #ec4899;"></i>
+                            </div>
+                            <h3>Love</h3>
+                        </div>
+                        <p>
+                            Romantic and heartfelt quotes about love and relationships
+                        </p>
+                        <button onclick="generateCategoryQuote('love')" class="generate-category-btn">
+                            Generate Quote
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sad Quotes -->
+                <div class="category-card">
+                    <div class="category-color-bar" style="background-color: #3b82f6;"></div>
+                    <div class="category-content">
+                        <div class="flex items-center mb-4">
+                            <div class="category-icon" style="background-color: #dbeafe;">
+                                <i class="fas fa-cloud-rain" style="color: #3b82f6;"></i>
+                            </div>
+                            <h3>Sad</h3>
+                        </div>
+                        <p>
+                            Reflective quotes for those moments of melancholy
+                        </p>
+                        <button onclick="generateCategoryQuote('sad')" class="generate-category-btn">
+                            Generate Quote
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Feeling Quotes -->
+                <div class="category-card">
+                    <div class="category-color-bar" style="background-color: #0d9488;"></div>
+                    <div class="category-content">
+                        <div class="flex items-center mb-4">
+                            <div class="category-icon" style="background-color: #ccfbf1;">
+                                <i class="fas fa-feather" style="color: #0d9488;"></i>
+                            </div>
+                            <h3>Feeling</h3>
+                        </div>
+                        <p>
+                            Quotes that capture the depth of human emotions
+                        </p>
+                        <button onclick="generateCategoryQuote('feeling')" class="generate-category-btn">
+                            Generate Quote
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Motivational Quotes -->
+                <div class="category-card">
+                    <div class="category-color-bar" style="background-color: #10b981;"></div>
+                    <div class="category-content">
+                        <div class="flex items-center mb-4">
+                            <div class="category-icon" style="background-color: #d1fae5;">
+                                <i class="fas fa-bolt" style="color: #10b981;"></i>
+                            </div>
+                            <h3>Motivation</h3>
+                        </div>
+                        <p>
+                            Inspiring quotes to fuel your ambition and drive
+                        </p>
+                        <button onclick="generateCategoryQuote('motivation')" class="generate-category-btn">
+                            Generate Quote
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Friendship Quotes -->
+                <div class="category-card">
+                    <div class="category-color-bar" style="background-color: #eab308;"></div>
+                    <div class="category-content">
+                        <div class="flex items-center mb-4">
+                            <div class="category-icon" style="background-color: #fef3c7;">
+                                <i class="fas fa-user-friends" style="color: #eab308;"></i>
+                            </div>
+                            <h3>Friendship</h3>
+                        </div>
+                        <p>
+                            Heartwarming quotes about the bonds of friendship
+                        </p>
+                        <button onclick="generateCategoryQuote('friendship')" class="generate-category-btn">
+                            Generate Quote
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Success Quotes -->
+                <div class="category-card">
+                    <div class="category-color-bar" style="background-color: #8b5cf6;"></div>
+                    <div class="category-content">
+                        <div class="flex items-center mb-4">
+                            <div class="category-icon" style="background-color: #ede9fe;">
+                                <i class="fas fa-trophy" style="color: #8b5cf6;"></i>
+                            </div>
+                            <h3>Success</h3>
+                        </div>
+                        <p>
+                            Quotes about achievement, perseverance, and triumph
+                        </p>
+                        <button onclick="generateCategoryQuote('success')" class="generate-category-btn">
+                            Generate Quote
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Life Quotes -->
+                <div class="category-card">
+                    <div class="category-color-bar" style="background-color: #6366f1;"></div>
+                    <div class="category-content">
+                        <div class="flex items-center mb-4">
+                            <div class="category-icon" style="background-color: #e0e7ff;">
+                                <i class="fas fa-leaf" style="color: #6366f1;"></i>
+                            </div>
+                            <h3>Life</h3>
+                        </div>
+                        <p>
+                            Profound quotes about life's journey and meaning
+                        </p>
+                        <button onclick="generateCategoryQuote('life')" class="generate-category-btn">
+                            Generate Quote
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Selected Quote Modal -->
+    <div id="quoteModal" class="modal">
+        <div class="modal-content">
+            <button id="closeModal" class="close-modal">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="flex justify-between items-start mb-6">
+                <div id="modalCategoryTag" class="category-tag">
+                    Motivation
+                </div>
+                <button id="modalLikeBtn" class="text-gray-400 hover:text-red-500 transition-colors">
+                    <i class="far fa-heart text-xl"></i>
+                </button>
+            </div>
+            
+            <div class="mb-8">
+                <p id="modalQuoteText" class="quote-text">
+                    "The only way to do great work is to love what you do."
+                </p>
+                <p id="modalQuoteAuthor" class="quote-author">
+                    - Steve Jobs
+                </p>
+            </div>
+            
+            <div class="quote-actions">
+                <button id="modalCopyBtn" class="action-btn">
+                    <i class="far fa-copy mr-2"></i> Copy
+                </button>
+                <button id="modalShareBtn" class="action-btn">
+                    <i class="fas fa-share-alt mr-2"></i> Share
+                </button>
+                <button onclick="generateAnotherInCategory()" class="action-btn primary">
+                    <i class="fas fa-sync-alt mr-2"></i> Another
+                </button>
+            </div>
+            
+            <!-- Share Options -->
+            <div id="modalShareOptions" class="share-options hidden">
+                <p class="text-gray-600 dark:text-gray-300 mb-3 text-center">Share on:</p>
+                <div class="social-icons">
+                    <a href="#" id="modalWhatsappShare" class="social-icon whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="#" id="modalInstagramShare" class="social-icon instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" id="modalTwitterShare" class="social-icon twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        Quote copied to clipboard!
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="flex items-center mb-4">
+                    <i class="fas fa-quote-right text-blue-400 text-2xl mr-2"></i>
+                    <h2 class="text-xl font-bold">QuoteHub</h2>
+                </div>
+                <p>
+                    Find inspiration and wisdom with our collection of quotes for every mood and occasion.
+                </p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Love</a></li>
+                    <li><a href="#">Motivation</a></li>
+                    <li><a href="#">Friendship</a></li>
+                    <li><a href="#">Success</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <div class="social-links">
+                    <a href="#">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 QuoteHub. All rights reserved.</p>
+            <a href="#" class="back-to-top">
+                <i class="fas fa-arrow-up mr-2"></i>Back to Top
+            </a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="quotes.js"></script>
+    <script src="category-script.js"></script>
+</body>
+</html>

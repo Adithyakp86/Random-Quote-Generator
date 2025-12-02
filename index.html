@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuoteHub - Random Quote Generator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="simple-style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-quote-right"></i>
+                <h1>QuoteHub</h1>
+            </div>
+            
+            <!-- Desktop Menu -->
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+            <!-- Dark Mode Toggle -->
+            <div class="flex items-center">
+                <button id="darkModeToggle" class="text-gray-800 dark:text-white mr-4">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="mobile-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Find Quotes for Every Mood</h1>
+            <p class="text-xl mb-10 max-w-2xl mx-auto hero-tags">
+                <span class="hero-tag">Love</span>
+                <span class="hero-tag">Attitude</span>
+                <span class="hero-tag">Motivation</span>
+                <span class="hero-tag">Sad</span>
+                <span class="hero-tag">Friendship</span>
+            </p>
+            <button id="generateQuoteBtn" class="generate-btn">
+                Generate Quote
+            </button>
+        </div>
+    </section>
+
+    <!-- Main Quote Display Section -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto">
+                <div id="quoteContainer" class="quote-container">
+                    <div class="flex justify-between items-start mb-6">
+                        <div id="categoryTag" class="category-tag">
+                            Motivation
+                        </div>
+                        <button id="likeBtn" class="text-gray-400 hover:text-red-500 transition-colors">
+                            <i class="far fa-heart text-xl"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <p id="quoteText" class="quote-text">
+                            "The only way to do great work is to love what you do."
+                        </p>
+                        <p id="quoteAuthor" class="quote-author">
+                            - Steve Jobs
+                        </p>
+                    </div>
+                    
+                    <div class="quote-actions">
+                        <button id="copyBtn" class="action-btn">
+                            <i class="far fa-copy mr-2"></i> Copy
+                        </button>
+                        <button id="shareBtn" class="action-btn">
+                            <i class="fas fa-share-alt mr-2"></i> Share
+                        </button>
+                        <button id="newQuoteBtn" class="action-btn primary">
+                            <i class="fas fa-sync-alt mr-2"></i> New Quote
+                        </button>
+                    </div>
+                    
+                    <!-- Share Options -->
+                    <div id="shareOptions" class="share-options hidden">
+                        <p class="text-gray-600 dark:text-gray-300 mb-3 text-center">Share on:</p>
+                        <div class="social-icons">
+                            <a href="#" id="whatsappShare" class="social-icon whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="#" id="instagramShare" class="social-icon instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" id="twitterShare" class="social-icon twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        Quote copied to clipboard!
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="flex items-center mb-4">
+                    <i class="fas fa-quote-right text-blue-400 text-2xl mr-2"></i>
+                    <h2 class="text-xl font-bold">QuoteHub</h2>
+                </div>
+                <p>
+                    Find inspiration and wisdom with our collection of quotes for every mood and occasion.
+                </p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Love</a></li>
+                    <li><a href="#">Motivation</a></li>
+                    <li><a href="#">Friendship</a></li>
+                    <li><a href="#">Success</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <div class="social-links">
+                    <a href="#">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 QuoteHub. All rights reserved.</p>
+            <a href="#" class="back-to-top">
+                <i class="fas fa-arrow-up mr-2"></i>Back to Top
+            </a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="quotes.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

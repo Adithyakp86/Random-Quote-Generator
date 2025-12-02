@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - QuoteHub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com/3.3.0"></script>
+        <script>
+            tailwind.config = {
+                darkMode: 'class',
+                theme: {
+                    extend: {
+                        colors: {
+                            dark: {
+                                900: '#111827',
+                                800: '#1f2937',
+                                700: '#374151',
+                                600: '#4b5563',
+                            }
+                        }
+                    }
+                }
+            }
+        </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 transition-colors duration-300">
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 left-0 right-0 bg-white dark:bg-gray-800 shadow-md z-50 transition-colors duration-300">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <i class="fas fa-quote-right text-blue-500 text-2xl mr-2"></i>
+                <h1 class="text-xl font-bold text-gray-800 dark:text-white">QuoteHub</h1>
+            </div>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="text-gray-800 dark:text-white hover:text-blue-500 font-medium">Home</a>
+                <a href="categories.html" class="text-gray-800 dark:text-white hover:text-blue-500 font-medium">Categories</a>
+                <a href="about.html" class="text-gray-800 dark:text-white hover:text-blue-500 font-medium">About</a>
+                <a href="contact.html" class="text-gray-800 dark:text-white hover:text-blue-500 font-medium">Contact</a>
+            </div>
+            
+            <!-- Dark Mode Toggle -->
+            <div class="flex items-center">
+                <button id="darkModeToggle" class="text-gray-800 dark:text-white mr-4">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden text-gray-800 dark:text-white">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white dark:bg-gray-800 py-4 px-4 transition-all duration-300">
+            <div class="flex flex-col space-y-3">
+                <a href="index.html" class="text-gray-800 dark:text-white hover:text-blue-500 font-medium">Home</a>
+                <a href="categories.html" class="text-gray-800 dark:text-white hover:text-blue-500 font-medium">Categories</a>
+                <a href="about.html" class="text-gray-800 dark:text-white hover:text-blue-500 font-medium">About</a>
+                <a href="contact.html" class="text-gray-800 dark:text-white hover:text-blue-500 font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-16 md:pt-32 md:pb-24 bg-gradient-to-r from-blue-500 to-purple-600 dark:from-blue-700 dark:to-purple-900 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">About QuoteHub</h1>
+            <p class="text-xl max-w-2xl mx-auto">
+                Your daily dose of inspiration and wisdom
+            </p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-8 md:p-12 mb-12">
+                    <h2 class="text-3xl font-bold text-gray-800 dark:text-white mb-6">Our Mission</h2>
+                    <p class="text-gray-600 dark:text-gray-300 text-lg mb-6">
+                        At QuoteHub, we believe that words have the power to inspire, heal, and transform. Our mission is to provide a curated collection of meaningful quotes that resonate with people from all walks of life.
+                    </p>
+                    <p class="text-gray-600 dark:text-gray-300 text-lg mb-6">
+                        Whether you're seeking motivation, comfort, wisdom, or just a moment of reflection, our platform offers a diverse range of quotes organized by themes and emotions to suit every mood and occasion.
+                    </p>
+                    <p class="text-gray-600 dark:text-gray-300 text-lg">
+                        Founded in 2025, QuoteHub has become a trusted source for daily inspiration, helping thousands of users find the perfect words to uplift their spirits and guide their journey.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                    <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-8">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-blue-100 dark:bg-blue-900 p-3 rounded-full mr-4">
+                                <i class="fas fa-lightbulb text-blue-500 dark:text-blue-300 text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800 dark:text-white">Inspiration</h3>
+                        </div>
+                        <p class="text-gray-600 dark:text-gray-300">
+                            Discover quotes that spark creativity and ignite your passion for life.
+                        </p>
+                    </div>
+
+                    <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-8">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-green-100 dark:bg-green-900 p-3 rounded-full mr-4">
+                                <i class="fas fa-heart text-green-500 dark:text-green-300 text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800 dark:text-white">Emotional Support</h3>
+                        </div>
+                        <p class="text-gray-600 dark:text-gray-300">
+                            Find solace in words that understand and validate your feelings.
+                        </p>
+                    </div>
+
+                    <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-8">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-purple-100 dark:bg-purple-900 p-3 rounded-full mr-4">
+                                <i class="fas fa-graduation-cap text-purple-500 dark:text-purple-300 text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800 dark:text-white">Wisdom</h3>
+                        </div>
+                        <p class="text-gray-600 dark:text-gray-300">
+                            Gain insights from the greatest minds throughout history.
+                        </p>
+                    </div>
+
+                    <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-8">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-yellow-100 dark:bg-yellow-900 p-3 rounded-full mr-4">
+                                <i class="fas fa-share-alt text-yellow-500 dark:text-yellow-300 text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800 dark:text-white">Community</h3>
+                        </div>
+                        <p class="text-gray-600 dark:text-gray-300">
+                            Share meaningful quotes with friends and build connections.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-8 md:p-12">
+                    <h2 class="text-3xl font-bold text-gray-800 dark:text-white mb-6">Features</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="flex">
+                            <div class="mr-4 text-blue-500">
+                                <i class="fas fa-check-circle text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-gray-800 dark:text-white mb-2">8+ Quote Categories</h3>
+                                <p class="text-gray-600 dark:text-gray-300">Organized collections for every mood and interest</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex">
+                            <div class="mr-4 text-blue-500">
+                                <i class="fas fa-check-circle text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-gray-800 dark:text-white mb-2">Dark/Light Mode</h3>
+                                <p class="text-gray-600 dark:text-gray-300">Switch between themes based on your preference</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex">
+                            <div class="mr-4 text-blue-500">
+                                <i class="fas fa-check-circle text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-gray-800 dark:text-white mb-2">Save Favorites</h3>
+                                <p class="text-gray-600 dark:text-gray-300">Bookmark quotes to revisit later</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex">
+                            <div class="mr-4 text-blue-500">
+                                <i class="fas fa-check-circle text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-gray-800 dark:text-white mb-2">Easy Sharing</h3>
+                                <p class="text-gray-600 dark:text-gray-300">Share inspiring quotes on social media</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex">
+                            <div class="mr-4 text-blue-500">
+                                <i class="fas fa-check-circle text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-gray-800 dark:text-white mb-2">Copy to Clipboard</h3>
+                                <p class="text-gray-600 dark:text-gray-300">Instantly copy quotes for personal use</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex">
+                            <div class="mr-4 text-blue-500">
+                                <i class="fas fa-check-circle text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-gray-800 dark:text-white mb-2">Fully Responsive</h3>
+                                <p class="text-gray-600 dark:text-gray-300">Perfect experience on all devices</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-quote-right text-blue-400 text-2xl mr-2"></i>
+                        <h2 class="text-xl font-bold">QuoteHub</h2>
+                    </div>
+                    <p class="text-gray-400">
+                        Find inspiration and wisdom with our collection of quotes for every mood and occasion.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="categories.html" class="text-gray-400 hover:text-white transition-colors">Categories</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors">About</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Categories</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Love</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Motivation</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Friendship</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Success</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Connect</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white text-xl transition-colors">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl transition-colors">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 QuoteHub. All rights reserved.</p>
+                <a href="#" class="inline-block mt-4 text-gray-400 hover:text-white transition-colors">
+                    <i class="fas fa-arrow-up mr-2"></i>Back to Top
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="about-script.js"></script>
+</body>
+</html>
